@@ -95,7 +95,9 @@ struct CompleteUploadActor::Work final : Platform, ExportIo {
             struct stat st{};
             if (!regular(fd) || fstat(fd, &st) != 0 || st.st_size < 0 ||
                 static_cast<std::uint64_t>(st.st_size) != f.bytes) {
-                if (fd >= 0) ::close(fd); fd = -1; return false;
+                if (fd >= 0) ::close(fd);
+                fd = -1;
+                return false;
             }
             return true;
         }
@@ -462,7 +464,8 @@ struct CompleteUploadActor::Work final : Platform, ExportIo {
         Spi lock;
         if (!lock.locked || csv_fd < 0 || !card()) return false;
         bool ok = ::fsync(csv_fd) == 0;
-        if (::close(csv_fd) != 0) ok = false; csv_fd = -1;
+        if (::close(csv_fd) != 0) ok = false;
+        csv_fd = -1;
         if (journal_fd >= 0) { ::close(journal_fd); journal_fd = -1; }
         return ok;
     }
