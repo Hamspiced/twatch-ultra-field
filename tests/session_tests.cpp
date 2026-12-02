@@ -284,8 +284,10 @@ void* operator new(std::size_t size) {
     throw std::bad_alloc();
 }
 void operator delete(void* p) noexcept { std::free(p); }
+void operator delete(void* p, std::size_t) noexcept { ::operator delete(p); }
 void* operator new[](std::size_t size) { return ::operator new(size); }
 void operator delete[](void* p) noexcept { ::operator delete(p); }
+void operator delete[](void* p, std::size_t) noexcept { ::operator delete[](p); }
 int main() {
     const auto sealed = complete_session();
     collisions_and_faults(); edge_conditions(); explicit_journal_versions(); upload_state_machine(sealed); memory_bound();
