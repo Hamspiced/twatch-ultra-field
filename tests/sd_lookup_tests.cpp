@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-only
 #include "sd_lookup.hpp"
 #include "file_index_reader.hpp"
+#include <algorithm>
 #include <cassert>
 #include <cstring>
 #include <fstream>

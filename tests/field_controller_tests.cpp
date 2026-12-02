@@ -18,7 +18,8 @@ struct Disk:PersistentIo {
     }
     std::size_t write_at(Stream s,std::uint64_t p,const std::uint8_t* in,std::size_t n)override{
         auto& d=data[static_cast<unsigned>(s)];if(p+n>d.size())d.resize(p+n);
-        if(n)std::memcpy(d.data()+p,in,n);return n;
+        if(n)std::memcpy(d.data()+p,in,n);
+        return n;
     }
     bool truncate(Stream s,std::uint64_t n)override{data[static_cast<unsigned>(s)].resize(n);return true;}
     bool sync(Stream)override{return true;}
@@ -59,7 +60,8 @@ int main() {
         a.generation=controller.model().navigation.generation();a.privacy_revision=policy.revision();return a;
     };
     auto go=[&](Route route) {auto a=action(Kind::Navigate);a.value=static_cast<int>(route);
-        if(route==Route::ZoneEdit)a.id=UINT64_MAX;CHECK(controller.execute(a));};
+        if(route==Route::ZoneEdit)a.id=UINT64_MAX;
+        CHECK(controller.execute(a));};
     auto drain=[&]{unsigned ticks=0;while(controller.model().busy){controller.tick(31);CHECK(++ticks<1000);}};
     go(Route::Statistics);drain();CHECK(controller.model().statistics.unique==100);
     go(Route::Observations);drain();CHECK(controller.model().page.count==8);

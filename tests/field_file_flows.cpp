@@ -18,7 +18,8 @@ struct Disk:PersistentIo {
     }
     std::size_t write_at(Stream s,std::uint64_t p,const std::uint8_t* in,std::size_t n)override{
         auto& d=data[unsigned(s)];if(p+n>d.size())d.resize(p+n);
-        if(n)std::memcpy(d.data()+p,in,n);return n;
+        if(n)std::memcpy(d.data()+p,in,n);
+        return n;
     }
     bool truncate(Stream s,std::uint64_t n)override{data[unsigned(s)].resize(n);return true;}
     bool sync(Stream)override{return true;}
@@ -73,7 +74,8 @@ struct Owner {
     Owner(PersistentStore& s,wardrive::PrivacyPolicy& p):store(s),policy(p),export_io(s),exporter(export_io,p){}
     static ReadResult read(void* c,std::uint8_t* out,std::size_t n) {
         auto& self=*static_cast<Owner*>(c);n=std::min({n,self.csv.size()-self.at,std::size_t{7}});
-        if(n)std::memcpy(out,self.csv.data()+self.at,n);self.at+=n;
+        if(n)std::memcpy(out,self.csv.data()+self.at,n);
+        self.at+=n;
         return {n,self.at==self.csv.size()?ReadState::eof:ReadState::data};
     }
     static bool start_import(void* c,FileId id,const CsvImportOptions& input,std::uint64_t generation,std::uint64_t revision){

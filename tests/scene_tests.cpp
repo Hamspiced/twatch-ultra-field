@@ -14,7 +14,8 @@ struct Disk:PersistentIo{
     bool size(Stream s,std::uint64_t& n)override{n=files[unsigned(s)].size();return true;}
     std::size_t read_at(Stream s,std::uint64_t p,std::uint8_t* out,std::size_t n)override{
         auto& f=files[unsigned(s)];if(p>f.size())return 0;n=std::min(n,f.size()-std::size_t(p));
-        if(n)std::memcpy(out,f.data()+p,n);return n;
+        if(n)std::memcpy(out,f.data()+p,n);
+        return n;
     }
     std::size_t write_at(Stream s,std::uint64_t p,const std::uint8_t* in,std::size_t n)override{
         auto& f=files[unsigned(s)];if(p+n>f.size())f.resize(p+n);if(n)std::memcpy(f.data()+p,in,n);return n;

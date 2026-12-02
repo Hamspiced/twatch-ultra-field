@@ -44,7 +44,8 @@ struct Files:PersistentIo,FileIo,WorkerFiles {
     }
     std::size_t write_at(Stream s,std::uint64_t p,const std::uint8_t* in,std::size_t n)override{
         check();if(!available)return 0;auto& d=data[unsigned(s)];if(p+n>d.size())d.resize(p+n);
-        if(n)std::memcpy(d.data()+p,in,n);return n;
+        if(n)std::memcpy(d.data()+p,in,n);
+        return n;
     }
     bool truncate(Stream s,std::uint64_t n)override{check();if(!available)return false;data[unsigned(s)].resize(n);return true;}
     bool sync(Stream)override{check();return available;}
@@ -67,7 +68,8 @@ struct Files:PersistentIo,FileIo,WorkerFiles {
     bool open_csv(FileId id)override{check();if(id.run_id!=77||id.kind!=ManagedFileKind::csv)return false;at=0;csv_open=true;return true;}
     ReadResult read_csv(std::uint8_t* out,std::size_t n)override{
         check();CHECK(csv_open);n=std::min({n,csv.size()-at,std::size_t{19}});
-        if(n)std::memcpy(out,csv.data()+at,n);at+=n;
+        if(n)std::memcpy(out,csv.data()+at,n);
+        at+=n;
         return {n,at==csv.size()?ReadState::eof:ReadState::data};
     }
     bool close_csv()override{check();if(csv_close_wait){--csv_close_wait;return false;}csv_open=false;return true;}
@@ -106,7 +108,8 @@ struct Network {
         CHECK(field::services::decode_response(n.query,
             R"({"success":true,"user":"DUMMY","statistics":{"discoveredWiFiGPS":12}})",out));
         out.status=n.cancelled?field::services::Status::Cancelled:field::services::Status::Success;
-        if(n.cleanup)--n.cleanup;closed=n.cleanup==0;if(closed)n.active=false;return true;
+        if(n.cleanup)--n.cleanup;
+        closed=n.cleanup==0;if(closed)n.active=false;return true;
     }
 };
 inline bool tile(void*,field_map::Tile,std::uint16_t* p,std::size_t n){std::fill_n(p,n,0x1234);return true;}

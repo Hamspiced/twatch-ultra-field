@@ -27,7 +27,7 @@ void mapper() {
         assert(known(metadata, wardrive::WifiStandardKnown) && metadata.wifi_standard == 1);
         assert(!known(metadata, wardrive::ChannelWidthKnown));
     }
-    for (const auto fixture : {std::pair{WifiPhyN,4},std::pair{WifiPhyAc,5},std::pair{WifiPhyAx,6}}) {
+    for (const auto& fixture : {std::pair{WifiPhyN,4},std::pair{WifiPhyAc,5},std::pair{WifiPhyAx,6}}) {
         const auto metadata = wifi_advertised_metadata(fixture.first | WifiPhyB, 6, 20, WifiSecondary::None);
         assert(metadata.wifi_standard == fixture.second && known(metadata, wardrive::WifiStandardKnown));
         assert(metadata.channel_width_mhz == 20 && metadata.center_frequency_mhz == 2437);
@@ -44,7 +44,7 @@ void mapper() {
     assert(metadata.channel_width_mhz == 40 && metadata.center_frequency_mhz == 2462);
     metadata = wifi_advertised_metadata(WifiPhyB, 14, 20, WifiSecondary::None);
     assert(metadata.channel_width_mhz == 20 && metadata.center_frequency_mhz == 2484);
-    for (const auto fixture : {
+    for (const auto& fixture : {
             std::pair{1,WifiSecondary::Below},std::pair{4,WifiSecondary::Below},
             std::pair{10,WifiSecondary::Above},std::pair{14,WifiSecondary::Below},
             std::pair{6,WifiSecondary::None},std::pair{6,WifiSecondary::Unknown}}) {
