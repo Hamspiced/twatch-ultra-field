@@ -32,6 +32,6 @@ jobs:
           cmake -S . -B build-ci -G Ninja -DCMAKE_BUILD_TYPE=Debug
           -DTWATCH_ENABLE_SANITIZERS=ON -DTWATCH_LVGL_DIR="$GITHUB_WORKSPACE/deps/lvgl"
       - name: Build
-        run: cmake --build build-ci --parallel 2
+        run: cmake --build build-ci --parallel 4
       - name: Test
         run: ctest --test-dir build-ci --output-on-failure

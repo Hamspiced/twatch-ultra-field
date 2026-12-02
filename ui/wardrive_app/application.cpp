@@ -281,7 +281,8 @@ bool Application::handle(field_ui::Action request){
     return submit(request,expected);
 }
 void Application::local_surface(){
-    if(workspace_)workspace_->leave(false);workspace_.reset();
+    if(workspace_)workspace_->leave(false);
+    workspace_.reset();
     if(!surface_)surface_=ui_framework::make_view<field_ui::Surface>(root_,field_ui::Actions{action,this});
     surface_->theme(state_.settings);surface_->begin(route(),state_.navigation.generation(),policy_revision_);
 }
@@ -350,7 +351,8 @@ void Application::render_local(const field_ui::Context& c){
             const auto& source=c.sources[i];if(source.id==c.selected_source)selected=static_cast<unsigned>(i);
             const int wrote=std::snprintf(options+used,sizeof(options)-used,"%s%.*s%s",i?"\n":"",
                 static_cast<int>(std::min<std::size_t>(source.label.size(),24)),source.label.data(),source.available?"":" (unavailable)");
-            if(wrote<0||static_cast<std::size_t>(wrote)>=sizeof(options)-used)break;used+=static_cast<std::size_t>(wrote);
+            if(wrote<0||static_cast<std::size_t>(wrote)>=sizeof(options)-used)break;
+            used+=static_cast<std::size_t>(wrote);
         }
         if(source_count_)s.choice("Acquisition source",F::Source,options,selected);
         s.toggle("Background collection (explicit opt-in)",F::Background,c.live&&c.live->background_enabled,0,
@@ -385,7 +387,8 @@ void Application::render_local(const field_ui::Context& c){
         s.button("Save public settings to SD",K::Refresh,0,bound_&&!pending_.command);break;
     case R::Analysis:
         s.button("Open spectrum controls",K::OpenSpectrum);s.route("Observed AP channels",R::Channels);
-        if(c.spectrum)field_ui::present_analysis(s,*c.spectrum,c.can_peak,c.can_floor,c.can_occupancy);break;
+        if(c.spectrum)field_ui::present_analysis(s,*c.spectrum,c.can_peak,c.can_floor,c.can_occupancy);
+        break;
     default:break;
     }
     s.finish();
