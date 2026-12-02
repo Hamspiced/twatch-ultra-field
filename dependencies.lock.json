@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "arduino_core": "esp32:esp32@3.3.10",
+  "repositories": [
+    {
+      "directory": "LilyGoLib",
+      "url": "https://github.com/Xinyuan-LilyGO/LilyGoLib.git",
+      "revision": "9116bf41ca551d75a42d16cab391fe254f21ab2c"
+    },
+    {
+      "directory": "LilyGoLib-ThirdParty",
+      "url": "https://github.com/Xinyuan-LilyGO/LilyGoLib-ThirdParty.git",
+      "revision": "7279435d6ff92204596a93bfb60b4170ea6b738d"
+    },
+    {
+      "directory": "lvgl",
+      "url": "https://github.com/lvgl/lvgl.git",
+      "revision": "c016f72d4c125098287be5e83c0f1abed4706ee5"
+    },
+    {
+      "directory": "wardrive-go",
+      "url": "https://github.com/RocketGod-git/wardrive-go.git",
+      "revision": "b30f16fb3b31807b2526678db2de12c377e09ff6"
+    }
+  ],
+  "bundled_versions": {
+    "RadioLib": "7.7.1",
+    "SensorLib": "0.5.0",
+    "Button2": "2.7.0",
+    "ST25R3916-NFC-RFAL": "1.0.1"
+  },
+  "notes": [
+    "Explicit LVGL 9.4.0 overrides the dependency bundle's LVGL 9.6.0.",
+    "The installed core lacks the named watch FQBN; compile_board.py uses the pinned local variant.",
+    "No package upgrade, upload, hardware detection or hardware verification is implied."
+  ]
+}

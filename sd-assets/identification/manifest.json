@@ -1,0 +1,1146 @@
+{
+  "schema": 1,
+  "revision": "b30f16fb3b31807b2526678db2de12c377e09ff6",
+  "inputs": {
+    "ble_vendor_data.json": "203cd581b7aec38db494a8503f96a8c7b1ae6e43e1963f5e73d356741a6034cc",
+    "oui_manuf.txt": "06707cd7f242904bdf77a97b8495f97cb78da366c9e6215754605f24deb393a9"
+  },
+  "record_size": 192,
+  "skipped_non_24bit_oui": 0,
+  "files": {
+    "oui.fdb": {
+      "count": 40111,
+      "bytes": 7701328,
+      "sha256": "af96c85a89d75596b12617fc171231c8290e855c043b4338f618cc407b43e0b3",
+      "ambiguous": 439
+    },
+    "company.fdb": {
+      "count": 3997,
+      "bytes": 767440,
+      "sha256": "274b996243b51170c83c728684e00c5fca7a256b874b56b60375c24bce3e030e",
+      "ambiguous": 0
+    },
+    "service.fdb": {
+      "count": 650,
+      "bytes": 124816,
+      "sha256": "112ab3201596bb8b886259ce54742d4a6d3227472420eb21a4f446fd7411e7a8",
+      "ambiguous": 0
+    }
+  },
+  "maker_categories": {
+    "009B": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "015B": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "04EB": [
+      "Smart home",
+      "house.fill"
+    ],
+    "0585": [
+      "Headphones",
+      "headphones"
+    ],
+    "059F": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "06D6": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "06D7": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "076B": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "0A1F": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "0B55": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "0BF2": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "0C4C": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "0C94": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "0CCD": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "0D65": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "0D9A": [
+      "Headphones",
+      "headphones"
+    ],
+    "0DCE": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "0E43": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "0EFF": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "0F02": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "0F7F": [
+      "E-bike / scooter",
+      "bicycle"
+    ],
+    "0FC4": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "1047": [
+      "E-bike / scooter",
+      "bicycle"
+    ],
+    "10C8": [
+      "Glucose monitor",
+      "cross.case.fill"
+    ],
+    "00B1": [
+      "Fitness",
+      "figure.run"
+    ],
+    "010D": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "0123": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "0155": [
+      "Smart home",
+      "house.fill"
+    ],
+    "018B": [
+      "Printer",
+      "printer.fill"
+    ],
+    "020B": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "0230": [
+      "Headphones",
+      "headphones"
+    ],
+    "026D": [
+      "Fitness",
+      "figure.run"
+    ],
+    "02AE": [
+      "Smart home",
+      "house.fill"
+    ],
+    "0334": [
+      "Smart home",
+      "house.fill"
+    ],
+    "0364": [
+      "Fitness",
+      "figure.run"
+    ],
+    "038A": [
+      "Smart home",
+      "house.fill"
+    ],
+    "043A": [
+      "Headphones",
+      "headphones"
+    ],
+    "04A5": [
+      "Headphones",
+      "headphones"
+    ],
+    "04D0": [
+      "Camera",
+      "camera.fill"
+    ],
+    "04DF": [
+      "Smart home",
+      "house.fill"
+    ],
+    "0594": [
+      "Smart home",
+      "house.fill"
+    ],
+    "05BA": [
+      "Smart home",
+      "house.fill"
+    ],
+    "062F": [
+      "Headphones",
+      "headphones"
+    ],
+    "063C": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "066A": [
+      "Printer",
+      "printer.fill"
+    ],
+    "0679": [
+      "Fitness",
+      "figure.run"
+    ],
+    "067D": [
+      "Fitness",
+      "figure.run"
+    ],
+    "0689": [
+      "Fitness",
+      "figure.run"
+    ],
+    "06A1": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "06B1": [
+      "Smart home",
+      "house.fill"
+    ],
+    "075A": [
+      "Headphones",
+      "headphones"
+    ],
+    "0768": [
+      "Fitness",
+      "figure.run"
+    ],
+    "083F": [
+      "Smart home",
+      "house.fill"
+    ],
+    "08EC": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "0933": [
+      "E-bike / scooter",
+      "bicycle"
+    ],
+    "094A": [
+      "Fitness",
+      "figure.run"
+    ],
+    "0960": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "09F1": [
+      "Camera",
+      "camera.fill"
+    ],
+    "0A80": [
+      "Headphones",
+      "headphones"
+    ],
+    "0AD4": [
+      "Printer",
+      "printer.fill"
+    ],
+    "0B01": [
+      "Smart home",
+      "house.fill"
+    ],
+    "0C29": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "0C82": [
+      "Controller",
+      "gamecontroller.fill"
+    ],
+    "0D0A": [
+      "Fitness",
+      "figure.run"
+    ],
+    "0D4F": [
+      "Smart ring",
+      "circle.circle.fill"
+    ],
+    "0D68": [
+      "Headphones",
+      "headphones"
+    ],
+    "0D81": [
+      "Headphones",
+      "headphones"
+    ],
+    "0D95": [
+      "Smart home",
+      "house.fill"
+    ],
+    "0EBB": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "0F08": [
+      "Fitness",
+      "figure.run"
+    ],
+    "0F7C": [
+      "Headphones",
+      "headphones"
+    ],
+    "0F88": [
+      "Smart home",
+      "house.fill"
+    ],
+    "1048": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "109D": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "10AE": [
+      "Headphones",
+      "headphones"
+    ],
+    "073A": [
+      "Smart home",
+      "drop.fill"
+    ],
+    "0EA1": [
+      "Smart home",
+      "drop.fill"
+    ],
+    "0D1B": [
+      "Smart home",
+      "drop.fill"
+    ],
+    "0040": [
+      "Printer",
+      "printer.fill"
+    ],
+    "0058": [
+      "TV",
+      "tv.fill"
+    ],
+    "005C": [
+      "Smart home",
+      "house.fill"
+    ],
+    "0067": [
+      "Headphones",
+      "headphones"
+    ],
+    "0068": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "0069": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "006B": [
+      "Fitness",
+      "figure.run"
+    ],
+    "0087": [
+      "Fitness",
+      "figure.run"
+    ],
+    "0089": [
+      "Headphones",
+      "headphones"
+    ],
+    "009F": [
+      "Fitness",
+      "figure.run"
+    ],
+    "00BA": [
+      "Headphones",
+      "headphones"
+    ],
+    "00CE": [
+      "Smart home",
+      "house.fill"
+    ],
+    "00D0": [
+      "Glucose monitor",
+      "cross.case.fill"
+    ],
+    "00D1": [
+      "Fitness",
+      "figure.run"
+    ],
+    "00D9": [
+      "Headphones",
+      "headphones"
+    ],
+    "00DC": [
+      "Toothbrush",
+      "mouth.fill"
+    ],
+    "0103": [
+      "Speaker",
+      "hifispeaker.fill"
+    ],
+    "0107": [
+      "Headphones",
+      "headphones"
+    ],
+    "010E": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "011F": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "012E": [
+      "Smart home",
+      "house.fill"
+    ],
+    "013B": [
+      "Smart home",
+      "house.fill"
+    ],
+    "0157": [
+      "Fitness",
+      "figure.run"
+    ],
+    "0167": [
+      "Glucose monitor",
+      "cross.case.fill"
+    ],
+    "016D": [
+      "Glucose monitor",
+      "cross.case.fill"
+    ],
+    "0170": [
+      "Glucose monitor",
+      "cross.case.fill"
+    ],
+    "017C": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "01D1": [
+      "Smart home",
+      "house.fill"
+    ],
+    "01E0": [
+      "Headphones",
+      "headphones"
+    ],
+    "01F1": [
+      "Printer",
+      "printer.fill"
+    ],
+    "01F9": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "01FC": [
+      "Fitness",
+      "figure.run"
+    ],
+    "020E": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "0243": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "0258": [
+      "Speaker",
+      "hifispeaker.fill"
+    ],
+    "025D": [
+      "Printer",
+      "printer.fill"
+    ],
+    "0282": [
+      "Headphones",
+      "headphones"
+    ],
+    "0295": [
+      "Headphones",
+      "headphones"
+    ],
+    "02B2": [
+      "Smart ring",
+      "circle.circle.fill"
+    ],
+    "02F2": [
+      "Camera",
+      "camera.fill"
+    ],
+    "0304": [
+      "Smart ring",
+      "circle.circle.fill"
+    ],
+    "0360": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "038D": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "0399": [
+      "Camera",
+      "camera.fill"
+    ],
+    "03D5": [
+      "Smart home",
+      "house.fill"
+    ],
+    "03FF": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "0421": [
+      "Controller",
+      "gamecontroller.fill"
+    ],
+    "044A": [
+      "E-bike / scooter",
+      "bicycle"
+    ],
+    "0494": [
+      "Headphones",
+      "headphones"
+    ],
+    "04AD": [
+      "Headphones",
+      "headphones"
+    ],
+    "04D8": [
+      "Camera",
+      "camera.fill"
+    ],
+    "04DE": [
+      "Smart home",
+      "house.fill"
+    ],
+    "051A": [
+      "Camera",
+      "camera.fill"
+    ],
+    "0533": [
+      "Headphones",
+      "headphones"
+    ],
+    "0553": [
+      "Game console",
+      "gamecontroller.fill"
+    ],
+    "055D": [
+      "Controller",
+      "gamecontroller.fill"
+    ],
+    "0576": [
+      "Tracker",
+      "mappin.circle.fill"
+    ],
+    "057F": [
+      "Controller",
+      "gamecontroller.fill"
+    ],
+    "0586": [
+      "Smart home",
+      "house.fill"
+    ],
+    "059D": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "05BC": [
+      "Smart home",
+      "house.fill"
+    ],
+    "05E8": [
+      "E-bike / scooter",
+      "bicycle"
+    ],
+    "05EB": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "05ED": [
+      "Printer",
+      "printer.fill"
+    ],
+    "0600": [
+      "Robot vacuum",
+      "fan.fill"
+    ],
+    "060F": [
+      "Smart home",
+      "house.fill"
+    ],
+    "0611": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "0618": [
+      "Headphones",
+      "headphones"
+    ],
+    "065F": [
+      "Printer",
+      "printer.fill"
+    ],
+    "067C": [
+      "Tracker",
+      "mappin.circle.fill"
+    ],
+    "0723": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "0755": [
+      "Printer",
+      "printer.fill"
+    ],
+    "07A2": [
+      "TV",
+      "tv.fill"
+    ],
+    "07D0": [
+      "Smart home",
+      "house.fill"
+    ],
+    "07D6": [
+      "Smart home",
+      "house.fill"
+    ],
+    "07F8": [
+      "Toothbrush",
+      "mouth.fill"
+    ],
+    "07FA": [
+      "Speaker",
+      "hifispeaker.fill"
+    ],
+    "080B": [
+      "Smart home",
+      "house.fill"
+    ],
+    "0820": [
+      "Smart home",
+      "house.fill"
+    ],
+    "0826": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "0870": [
+      "Smart home",
+      "house.fill"
+    ],
+    "08AA": [
+      "Drone",
+      "airplane"
+    ],
+    "08B4": [
+      "Smart home",
+      "house.fill"
+    ],
+    "08C3": [
+      "Tracker",
+      "mappin.circle.fill"
+    ],
+    "0915": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "0941": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "0977": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "0998": [
+      "Tracker",
+      "mappin.circle.fill"
+    ],
+    "0A10": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "0A4F": [
+      "E-bike / scooter",
+      "bicycle"
+    ],
+    "0B27": [
+      "Smart home",
+      "house.fill"
+    ],
+    "0B6A": [
+      "Printer",
+      "printer.fill"
+    ],
+    "0BA3": [
+      "Headphones",
+      "headphones"
+    ],
+    "0BA6": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "0BA9": [
+      "Smart home",
+      "house.fill"
+    ],
+    "0BC6": [
+      "TV",
+      "tv.fill"
+    ],
+    "0C4F": [
+      "Robot vacuum",
+      "fan.fill"
+    ],
+    "0DE8": [
+      "Smart home",
+      "house.fill"
+    ],
+    "0E41": [
+      "Computer",
+      "laptopcomputer"
+    ],
+    "0E45": [
+      "Tracker",
+      "mappin.circle.fill"
+    ],
+    "0F1F": [
+      "E-bike / scooter",
+      "bicycle"
+    ],
+    "0F75": [
+      "Glucose monitor",
+      "cross.case.fill"
+    ],
+    "106E": [
+      "Fitness",
+      "figure.run"
+    ],
+    "10BC": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "10D1": [
+      "Computer",
+      "laptopcomputer"
+    ],
+    "10D4": [
+      "Camera",
+      "camera.fill"
+    ],
+    "10D7": [
+      "Camera",
+      "camera.fill"
+    ]
+  },
+  "service_categories": {
+    "FC82": [
+      "Fitness",
+      "figure.run"
+    ],
+    "FD1C": [
+      "Printer",
+      "printer.fill"
+    ],
+    "FDD5": [
+      "E-bike / scooter",
+      "bicycle"
+    ],
+    "FDDC": [
+      "Fitness",
+      "figure.run"
+    ],
+    "FC83": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "FCA8": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "FCA9": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "FCB0": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "FCB4": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "FCB5": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "FCB6": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "FCB9": [
+      "Smart home",
+      "house.fill"
+    ],
+    "FCBB": [
+      "Robot vacuum",
+      "fan.fill"
+    ],
+    "FCBF": [
+      "Smart home",
+      "house.fill"
+    ],
+    "FCD2": [
+      "Smart home",
+      "house.fill"
+    ],
+    "FCD4": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "FCF4": [
+      "Smart home",
+      "house.fill"
+    ],
+    "FCFE": [
+      "Headphones",
+      "headphones"
+    ],
+    "FD04": [
+      "Headphones",
+      "headphones"
+    ],
+    "FD20": [
+      "Headphones",
+      "headphones"
+    ],
+    "FD50": [
+      "Smart home",
+      "house.fill"
+    ],
+    "FD56": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "FD57": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "FD58": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "FD65": [
+      "Controller",
+      "gamecontroller.fill"
+    ],
+    "FD66": [
+      "Printer",
+      "printer.fill"
+    ],
+    "FD71": [
+      "Headphones",
+      "headphones"
+    ],
+    "FD75": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "FD76": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "FD77": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "FD78": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "FD79": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "FD7A": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "FD7B": [
+      "Smart home",
+      "house.fill"
+    ],
+    "FD84": [
+      "Tracker",
+      "mappin.circle.fill"
+    ],
+    "FD8A": [
+      "Smart home",
+      "house.fill"
+    ],
+    "FD93": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "FDB0": [
+      "Smart ring",
+      "circle.circle.fill"
+    ],
+    "FDB1": [
+      "Smart ring",
+      "circle.circle.fill"
+    ],
+    "FDCE": [
+      "Headphones",
+      "headphones"
+    ],
+    "FDE3": [
+      "Glucose monitor",
+      "cross.case.fill"
+    ],
+    "FDFA": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "FDFB": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "FE07": [
+      "Speaker",
+      "hifispeaker.fill"
+    ],
+    "FE0C": [
+      "Toothbrush",
+      "mouth.fill"
+    ],
+    "FE0D": [
+      "Toothbrush",
+      "mouth.fill"
+    ],
+    "FE0F": [
+      "Smart home",
+      "house.fill"
+    ],
+    "FE1F": [
+      "Fitness",
+      "figure.run"
+    ],
+    "FE24": [
+      "Smart home",
+      "house.fill"
+    ],
+    "FE30": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "FE31": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "FE33": [
+      "Tracker",
+      "mappin.circle.fill"
+    ],
+    "FE46": [
+      "Headphones",
+      "headphones"
+    ],
+    "FE47": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "FE48": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "FE4A": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "FE4B": [
+      "Smart home",
+      "house.fill"
+    ],
+    "FE4C": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "FE65": [
+      "Tracker",
+      "mappin.circle.fill"
+    ],
+    "FE79": [
+      "Printer",
+      "printer.fill"
+    ],
+    "FE7A": [
+      "Headphones",
+      "headphones"
+    ],
+    "FE7D": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "FE7F": [
+      "Headphones",
+      "headphones"
+    ],
+    "FE80": [
+      "Headphones",
+      "headphones"
+    ],
+    "FE81": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "FE82": [
+      "Health monitor",
+      "cross.case.fill"
+    ],
+    "FE88": [
+      "Smart home",
+      "house.fill"
+    ],
+    "FE89": [
+      "Headphones",
+      "headphones"
+    ],
+    "FE96": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "FE97": [
+      "Vehicle",
+      "car.fill"
+    ],
+    "FE98": [
+      "Smart home",
+      "house.fill"
+    ],
+    "FE99": [
+      "Smart home",
+      "house.fill"
+    ],
+    "FE9A": [
+      "Beacon",
+      "sensor.tag.radiowaves.forward.fill"
+    ],
+    "FEA4": [
+      "Smart home",
+      "house.fill"
+    ],
+    "FEA5": [
+      "Camera",
+      "camera.fill"
+    ],
+    "FEA6": [
+      "Camera",
+      "camera.fill"
+    ],
+    "FEA8": [
+      "Smart home",
+      "house.fill"
+    ],
+    "FEA9": [
+      "Smart home",
+      "house.fill"
+    ],
+    "FEAF": [
+      "Smart home",
+      "house.fill"
+    ],
+    "FEB0": [
+      "Smart home",
+      "house.fill"
+    ],
+    "FEB4": [
+      "Smart home",
+      "house.fill"
+    ],
+    "FEB5": [
+      "Smart home",
+      "house.fill"
+    ],
+    "FEBB": [
+      "IoT / DIY",
+      "cpu.fill"
+    ],
+    "FEBC": [
+      "Glucose monitor",
+      "cross.case.fill"
+    ],
+    "FEE0": [
+      "Fitness",
+      "figure.run"
+    ],
+    "FEE1": [
+      "Fitness",
+      "figure.run"
+    ],
+    "FEEC": [
+      "Tracker",
+      "mappin.circle.fill"
+    ],
+    "FEED": [
+      "Tracker",
+      "mappin.circle.fill"
+    ],
+    "FEEE": [
+      "Fitness",
+      "figure.run"
+    ],
+    "FEEF": [
+      "Fitness",
+      "figure.run"
+    ],
+    "FEFC": [
+      "Beacon",
+      "sensor.tag.radiowaves.forward.fill"
+    ],
+    "FEFD": [
+      "Beacon",
+      "sensor.tag.radiowaves.forward.fill"
+    ],
+    "FEFE": [
+      "Headphones",
+      "headphones"
+    ]
+  }
+}

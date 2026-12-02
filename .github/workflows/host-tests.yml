@@ -1,0 +1,37 @@
+name: Host sanitizer tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  native-lvgl:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Audit published source
+        run: python3 tools/check_publication.py
+      - name: Install host tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y cmake ninja-build g++ python3 libssl-dev
+      - name: Fetch exact LVGL revision
+        run: |
+          git init deps/lvgl
+          git -C deps/lvgl remote add origin https://github.com/lvgl/lvgl.git
+          git -C deps/lvgl fetch --depth=1 origin c016f72d4c125098287be5e83c0f1abed4706ee5
+          git -C deps/lvgl checkout --detach FETCH_HEAD
+          test "$(git -C deps/lvgl rev-parse HEAD)" = c016f72d4c125098287be5e83c0f1abed4706ee5
+      - name: Configure
+        run: >-
+          cmake -S . -B build-ci -G Ninja -DCMAKE_BUILD_TYPE=Debug
+          -DTWATCH_ENABLE_SANITIZERS=ON -DTWATCH_LVGL_DIR="$GITHUB_WORKSPACE/deps/lvgl"
+      - name: Build
+        run: cmake --build build-ci --parallel 2
+      - name: Test
+        run: ctest --test-dir build-ci --output-on-failure

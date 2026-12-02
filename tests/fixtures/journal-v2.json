@@ -1,0 +1,15 @@
+{
+  "frame_bytes": 194,
+  "extension_bytes": 73,
+  "flags": 2081,
+  "service_uuids": [
+    "0000180f00001000800000805f9b34fb",
+    "0000180a00001000800000805f9b34fb"
+  ],
+  "manufacturer_data": "01020304",
+  "service_data": "050607",
+  "service_data_uuid": "0000180f00001000800000805f9b34fb",
+  "connectability": "Yes",
+  "address_kind": "RandomResolvable",
+  "source_kind": "InternalBle"
+}

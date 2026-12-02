@@ -1,0 +1,71 @@
+T-Watch Ultra Field: source and dependency provenance
+====================================================
+
+Native project
+--------------
+Native source files carry SPDX-License-Identifier: GPL-3.0-only unless an
+individual file states otherwise. LICENSE contains the GPL version 3 text.
+No additional noncommercial restriction is imposed by this project.
+
+Wardrive Go
+-----------
+Repository: https://github.com/RocketGod-git/wardrive-go
+Pinned revision: b30f16fb3b31807b2526678db2de12c377e09ff6
+Credit: RocketGod and upstream contributors.
+License: upstream GNU GPL version 3; the retained license is also available at
+upstream/reference/LICENSE.
+
+Selected reference files remain unmodified in upstream/reference/. Native
+adaptations and deliberate differences are recorded in
+upstream/wardrive-go.lock.json and core/classify/rule_sources.json.
+
+The public vendor/company/service datasets under sd-assets/identification/source/
+are verbatim inputs from app/src/main/assets/ at the pinned revision. Their
+hashes are locked in upstream/wardrive-go.lock.json. The generated .fdb indices
+and manifest can be reproduced with tools/build_identification_index.py.
+Original upstream and dataset authors retain their rights; the project does not
+claim authorship of manufacturer names, assignments or upstream data.
+
+External dependencies (not vendored in this repository)
+------------------------------------------------------
+LVGL: https://github.com/lvgl/lvgl
+Pinned revision: c016f72d4c125098287be5e83c0f1abed4706ee5 (9.4.0)
+License: MIT; see the dependency's LICENCE.txt.
+Copyright (c) 2025 LVGL Kft.
+
+LilyGoLib: https://github.com/Xinyuan-LilyGO/LilyGoLib
+Pinned revision: 9116bf41ca551d75a42d16cab391fe254f21ab2c
+License: MIT; see the dependency's LICENSE.
+Copyright (c) 2025 Xinyuan Electronics.
+
+LilyGoLib-ThirdParty:
+https://github.com/Xinyuan-LilyGO/LilyGoLib-ThirdParty
+Pinned revision: 7279435d6ff92204596a93bfb60b4170ea6b738d
+This is a multi-library bundle, not a single license grant. Individual library
+licenses and notices apply, including those for RadioLib, SensorLib, Button2,
+NFC libraries and other transitively compiled dependencies.
+
+Arduino-ESP32 / ESP-IDF:
+https://github.com/espressif/arduino-esp32
+Required Arduino package: esp32:esp32@3.3.10
+The package contains components under multiple licenses, including LGPL/Apache
+components and binary-only Espressif SDK/radio libraries. Consult the exact
+installed package and component licenses before distributing combined binaries.
+The project's GPL notice does not grant rights to relicense these dependencies.
+This source release does not distribute those libraries or a combined firmware
+image and makes no claim that the complete vendor stack is open source.
+
+OpenSSL is used by host-only cryptographic tests. OpenSSL 3 is externally
+installed and distributed under Apache-2.0; it is not vendored here.
+
+Fixtures and exclusions
+-----------------------
+tests/fixtures/vault-v1.bin is a deterministic encrypted test vector generated
+from the dummy credentials and test-only passphrase in tests/vault_tests.cpp.
+The journal fixtures are synthetic compatibility inputs. None is a device
+backup, production credential store, real observation capture or flash image.
+
+Vendor SDK trees, proprietary USB firmware blobs, real device backups, credentials,
+telemetry, GNSS tracks and locally built firmware images are not published by
+this initial source release. Generated public lookup data and synthetic test
+vectors are the intentional binary-data exceptions in the source tree.

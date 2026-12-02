@@ -1,0 +1,11 @@
+{
+  "type": "BLE",
+  "source_id": 7,
+  "key": "aa:bb:cc:dd:ee:ff",
+  "name": "legacy",
+  "rssi": -76,
+  "observed_ms": 1234,
+  "utc_seconds": 1700000000,
+  "metadata": "unknown",
+  "frame_bytes": 119
+}

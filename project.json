@@ -1,0 +1,63 @@
+{
+  "name": "twatch-ultra-field",
+  "version": "0.1.0-alpha.1",
+  "status": "experimental source-only prerelease; unified UI and real ESP-SDR basic operation verified; full upstream parity incomplete",
+  "language": "C++17",
+  "license": "GPL-3.0-only",
+  "repository": "https://github.com/Hamspiced/twatch-ultra-field",
+  "priority": "watch-first; acquisition is opt-in and subordinate to watch services",
+  "dependencies_lock": "dependencies.lock.json",
+  "feature_inventory": "config/feature_inventory.json",
+  "commands": {
+    "configure_full": "cmake -S . -B build-ui -DCMAKE_BUILD_TYPE=Debug -DTWATCH_ENABLE_SANITIZERS=ON -DTWATCH_LVGL_DIR=deps/lvgl",
+    "build": "cmake --build build-ui --parallel 4",
+    "test": "ctest --test-dir build-ui --output-on-failure",
+    "fetch_dependencies": "python3 tools/fetch_dependencies.py",
+    "compile_board": "python3 tools/compile_board.py",
+    "compile_experimental_sdr": "python3 tools/compile_board.py --esp-sdr"
+  },
+  "validation": {
+    "native_sanitizer_suites_passed": 86,
+    "both_915_profiles_compiled": true,
+    "esp_sdr_enabled_flash_bytes": 3011361,
+    "esp_sdr_disabled_flash_bytes": 2983533,
+    "flash_slot_bytes": 3145728,
+    "esp_sdr_static_ram_bytes": 102684,
+    "negative_capture_bank_overlap_test": "rejected_as_required",
+    "physical_esp_sdr_validated_frames": 299,
+    "physical_esp_sdr_stop_release_verified": true,
+    "capture_errors_observed": false,
+    "physical_ui": "dashboard/GNSS/Back/Home operator-confirmed",
+    "lora": "mode start/stop recorded; changing display operator-confirmed",
+    "full_hardware_acceptance": false,
+    "limits": [
+      "No calibrated RF or packet reception claim",
+      "No authenticated provider acceptance",
+      "No long-duration power or broad device compatibility acceptance"
+    ]
+  },
+  "development_safety": {
+    "charging_enabled": true,
+    "charge_voltage_mv": 4200,
+    "fast_charge_ma": 200,
+    "precharge_ma": 100,
+    "termination_ma": 25,
+    "backup_cell_charging_enabled": false,
+    "battery_guard_changed": false,
+    "default_lora_band": "unconfirmed; survey disabled",
+    "upload_default_enabled": false,
+    "gps_routine_interval_hours": [
+      24,
+      48
+    ],
+    "partition_profile": "exact 16-MiB private layout, no coredump; verify before installation"
+  },
+  "distribution": {
+    "source_only": true,
+    "vendor_sdks_included": false,
+    "combined_board_binaries_included": false,
+    "private_device_data_included": false,
+    "external_sdk_contains_binary_components": true
+  },
+  "full_port_complete": false
+}

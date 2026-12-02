@@ -1,0 +1,26 @@
+Wardrive Go native watch adaptation
+
+This project adapts selected models, signal-strength mappings, privacy behavior,
+and WiGLE CSV field semantics from RocketGod-git/wardrive-go.
+Upstream project: https://github.com/RocketGod-git/wardrive-go
+Upstream author/project credit: RocketGod and the upstream contributors.
+It is an independent adaptation, not an official release or an Android runtime.
+
+The original Wardrive Go reference files remain unmodified under
+upstream/reference/ and retain their GPL-3.0 license. The native adaptation is
+distributed under GPL-3.0-only; the GPL version 3 text is provided in LICENSE.
+The pinned revision, reference hashes, translation boundaries, known deviations,
+and pending integrations are recorded in upstream/wardrive-go.lock.json.
+
+Optional LVGL is an external MIT-licensed dependency and is not vendored here.
+No Piglet firmware source or proprietary USB firmware blobs are copied here.
+
+The public repository includes generated identification indices alongside their
+hash-matched source assets in sd-assets/identification/source/. These originate
+from the pinned Wardrive Go project; upstream copyrights and notices remain in
+force. See THIRD_PARTY_NOTICES for provenance and dependency licensing boundaries.
+
+ESP32 board builds use external Arduino-ESP32/ESP-IDF and vendor libraries under
+their respective licenses, including binary-only SDK components. Those components
+are not relicensed by this project's GPL notice. The initial public release does
+not distribute a combined board firmware image or a vendor SDK archive.

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "b30f16fb3b31807b2526678db2de12c377e09ff6",
+  "evidence_status": "pinned-source-audit; no native-target or external hardware acceptance",
+  "providers": [
+    {"provider":"WiGLE","host":"api.wigle.net","authentication":"Basic apiName:apiToken","method":"GET","path":"/api/v2/network/search","parameters":["onlymine=true","resultsPerPage","searchAfter","latrange1","latrange2","longrange1","longrange2"],"response":["success","results[].netid","results[].ssid","results[].trilat","results[].trilong","results[].channel","results[].encryption","searchAfter|search_after","totalResults"],"evidence":"net/WigleSearch.kt"},
+    {"provider":"WiGLE","host":"api.wigle.net","authentication":"Basic apiName:apiToken","method":"GET","path":"/api/v2/stats/user","response":["success","user","rank","monthRank","statistics"],"evidence":"net/WigleStats.kt:user"},
+    {"provider":"WiGLE","host":"api.wigle.net","authentication":"optional upstream; explicit credentials/network policy locally","method":"GET","path":"/api/v2/stats/standings","parameters":["sort=discovered|monthcount","pagestart","pageend"],"response":["results","totalUsers","myUsername"],"evidence":"net/WigleStats.kt:standings/raceWindow","native_difference":"Preserve reported rank; do not subtract anonymous users or fabricate replacement ranks."},
+    {"provider":"WiGLE","host":"api.wigle.net","method":"GET","path":"/api/v2/stats/group","response":["groups"],"evidence":"net/WigleStats.kt:groups"},
+    {"provider":"WiGLE","host":"api.wigle.net","method":"GET","path":"/api/v2/group/groupMembers","parameters":["groupid"],"response":["group.groupName","users"],"evidence":"net/WigleStats.kt:groupMembers"},
+    {"provider":"WDGWars","host":"wdgwars.pl","authentication":"X-API-Key","method":"GET","path":"/api/me","response":["ok|username","total","wifi","ble","aircraft","mesh","your_rank|rank","gang","gang_role","recent_today","recent_7d","reinforce_total","cracked","credits.balance"],"evidence":"net/WdgwStats.kt:me"},
+    {"provider":"WDGWars","host":"wdgwars.pl","authentication":"X-API-Key","method":"GET","path":"/api/leaderboard","response":["_as_of","today","week","all_time","gangs","cells"],"evidence":"net/WdgwStats.kt:leaderboard","native_difference":"Unknown user names remain unknown; no playerN or gangN fabrication."},
+    {"provider":"Wardrift","verified_query_endpoints":[],"blocked":"No pinned source or verified first-party query/stats protocol. Existing POST ingest contract remains separate; do not invent GET endpoints."}
+  ],
+  "external_sources": [
+    {"name":"Piglet iosESP","transport":"BLE GATT","service_uuid":"47686F73-7445-5350-4272-696467655376","rx_uuid":"0147686F-7374-4553-5042-726964675852","tx_uuid":"0247686F-7374-4553-5042-726964675854","wire":"GB v1 little-endian framed ACK/output; WD:AP/GPS/CAPS/PLAN/STATUS/BEGIN/END/MODE","clock":"Node ts is uint32 uptime, never UTC or watch monotonic.","blockers":["Exact node model and firmware/protocol version","Passive command behavior verified on selected node","5-GHz requires source-reported capability and suitable hardware"],"implementation_origin":"Existing native implementation only; no differently licensed Piglet implementation copied."},
+    {"name":"Biscuit","transport":"unverified","blockers":["Exact hardware/model","Firmware repository/revision/license","Wire framing, handshake, passive observation protocol","Host and power topology"],"status":"No pinned Biscuit implementation found; not a universal node alias."},
+    {"name":"Ghost ESP / Poltergeist","transport":"CDC-ACM or CP210x serial 115200","upstream_commands":["help","chipinfo","scanap","list -a","stopscan"],"wire":"ANSI console labelled SSID/BSSID/RSSI/Channel/Band/Company fields","evidence":"usb/GhostEsp.kt","blockers":["Exact firmware/build and passive semantics","Native host serial driver","Do not follow upstream's scan-anyway fallback on unidentified firmware"],"band_rule":"Channel alone is insufficient to prove 5/6 GHz where numbering overlaps."},
+    {"name":"KOKO Marauder","transport":"CP210x serial 115200","upstream_passive_commands":["sniffbeacon","sniffprobe","channel -s N","stopscan -f"],"additional_upstream_mode":"wardrive logger may require node GNSS fix; passive semantics of selected firmware require audit","wire":"WiGLE-like CSV or RSSI Ch: N BSSID ESSID: / Client: Requesting: console records","evidence":"usb/KokoMarauder.kt","blockers":["Exact model/chip/firmware","CP210x VID/PID is not firmware identity","Native host serial driver; no reset/scan commands sent by this audit"]},
+    {"name":"FREE-WILi 2","transport":"CDC-ACM 115200, DTR disabled","upstream_commands":["w","w","s","q"],"wire":"*wifiscan console records","evidence":"usb/FreeWili.kt","blockers":["Exact menu/firmware protocol","Whether selected scan command is passive-only","Native host driver and powered topology"]},
+    {"name":"USB monitor Wi-Fi","chipsets":["AR9271","RTL8187","RTL8821AU","RTL8814AU","MT7612U","RT3070/RT5370/RT5372"],"registry_only":["RTL8812AU 0bda:8812/881a"],"firmware_assets":["htc_9271.fw","mt7662.bin","mt7662_rom_patch.bin","rt2870.bin"],"evidence":"usb/UsbBeast.kt and chipset-specific loaders/monitor files","blockers":["Exact adapter model/VID/PID/chip and RF revision/EEPROM","Per-chip native USB control/bulk implementation","Firmware hash/license acceptance","Powered USB host topology and radio/power ownership","Hardware acceptance for actual monitor RX"],"status":"No watch USB monitor driver implemented; Android USB classes are not portable drivers."},
+    {"name":"PCAP","evidence":"usb/PcapWriter.kt, MonitorLive.kt, MonitorCapture.kt","wire":"Classic PCAP version 2.4, little endian, linktype 105 raw IEEE802.11 upstream writer","native_requirement":["Bounded streaming SD IO","Real packet timestamps or explicit timestamp absence","Per-record original/captured lengths and truncation","Passive-only selected driver"],"upstream_difference":"Pinned writer fabricates per-packet times from current wall time; do not reproduce as measured RF timing."},
+    {"name":"PMKID workflows","evidence":"usb/PmkidCapture.kt","scope":"Only passive capture parsing/display permitted by current task; no active frame injection or authentication initiation."},
+    {"name":"RTL-SDR","status":"No pinned RTL-SDR IQ backend found. Realtek Wi-Fi drivers are not RTL-SDR.","blockers":["Exact dongle tuner/model/VID/PID","Native USB IQ driver and transfer-rate feasibility","Powered USB topology","Tuner clock/gain/sample metadata and acceptance"]},
+    {"name":"Cellular / native 5-6-GHz","status":"Requires suitable external measured source; watch internal radios do not imply these capabilities."}
+  ],
+  "classification_safeguards": [
+    "BLE company IDs and service UUIDs are separate namespaces.",
+    "A custom UUID ending/starting with a familiar 16-bit value is not a Bluetooth-base UUID.",
+    "Company-only Apple/Meta must remain vendor-only.",
+    "0x1812 HID is not necessarily a keyboard; FD6F exposure service is not proof of phone hardware.",
+    "Find My manufacturer/service payload is protocol evidence, not proof of ownership, intent or device model.",
+    "OUI inference requires valid unicast globally administered address and known public BLE address kind.",
+    "439 duplicate conflicting OUI records remain ambiguous, not last-wins.",
+    "Wildcard probe plus broad Espressif OUI is insufficient to label a surveillance device.",
+    "All pinned asset category labels are retained in sd-assets/identification/manifest.json; unsupported mappings remain unknown."
+  ]
+}

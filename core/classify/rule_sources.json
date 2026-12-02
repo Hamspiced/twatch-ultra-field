@@ -1,0 +1,1208 @@
+{
+  "upstream_revision": "b30f16fb3b31807b2526678db2de12c377e09ff6",
+  "source_sha256": {
+    "app/src/main/java/com/rocketgod/warble/classify/NotableDevices.kt": "e797cb381de988c4e2918ba983f91c0d83bc6376b8d6b29e6715520c71249d6a",
+    "app/src/main/java/com/rocketgod/warble/classify/BleClassifier.kt": "5ecc09eb61ccd39ae5dc0eb0f03e386f76770c785af255c93d7500398c72a6c4",
+    "app/src/main/java/com/rocketgod/warble/classify/OuiLookup.kt": "56a27e679bf8db88c3d839227fc643732b8fc15edc544fec40a7ad7240e2bf7c",
+    "app/src/main/assets/ble_vendor_data.json": "203cd581b7aec38db494a8503f96a8c7b1ae6e43e1963f5e73d356741a6034cc",
+    "app/src/main/assets/oui_manuf.txt": "06707cd7f242904bdf77a97b8495f97cb78da366c9e6215754605f24deb393a9"
+  },
+  "raw_rule_sources": [
+    {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/NotableDevices.kt",
+      "line": 49,
+      "namespace": "OUI",
+      "raw": "add(NotableCategory.SURVEILLANCE, \"Flock\", \"b4:1e:52\")",
+      "prefixes": [
+        "b4:1e:52"
+      ],
+      "adaptation": "optional vendor association; unique asset assignment required"
+    },
+    {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/NotableDevices.kt",
+      "line": 51,
+      "namespace": "OUI",
+      "raw": "add(NotableCategory.BODYCAM, \"Axon\", \"00:25:df\")",
+      "prefixes": [
+        "00:25:df"
+      ],
+      "adaptation": "optional vendor association; unique asset assignment required"
+    },
+    {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/NotableDevices.kt",
+      "line": 53,
+      "namespace": "OUI",
+      "raw": "add(NotableCategory.TRAFFIC, \"Genetec\", \"00:bf:15\", \"0c:bf:15\")",
+      "prefixes": [
+        "00:bf:15",
+        "0c:bf:15"
+      ],
+      "adaptation": "optional vendor association; unique asset assignment required"
+    },
+    {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/NotableDevices.kt",
+      "line": 54,
+      "namespace": "OUI",
+      "raw": "add(NotableCategory.TRAFFIC, \"Neology\", \"00:17:3d\")",
+      "prefixes": [
+        "00:17:3d"
+      ],
+      "adaptation": "optional vendor association; unique asset assignment required"
+    },
+    {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/NotableDevices.kt",
+      "line": 55,
+      "namespace": "OUI",
+      "raw": "add(NotableCategory.TRAFFIC, \"Sensys Gatso\", \"00:22:9f\")",
+      "prefixes": [
+        "00:22:9f"
+      ],
+      "adaptation": "optional vendor association; unique asset assignment required"
+    },
+    {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/NotableDevices.kt",
+      "line": 56,
+      "namespace": "OUI",
+      "raw": "add(NotableCategory.TRAFFIC, \"Gatso\", \"00:18:29\")",
+      "prefixes": [
+        "00:18:29"
+      ],
+      "adaptation": "optional vendor association; unique asset assignment required"
+    },
+    {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/NotableDevices.kt",
+      "line": 57,
+      "namespace": "OUI",
+      "raw": "add(NotableCategory.TRAFFIC, \"Jenoptik\", \"00:04:4c\")",
+      "prefixes": [
+        "00:04:4c"
+      ],
+      "adaptation": "optional vendor association; unique asset assignment required"
+    },
+    {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/NotableDevices.kt",
+      "line": 58,
+      "namespace": "OUI",
+      "raw": "add(NotableCategory.TRAFFIC, \"Redflex\", \"00:30:7e\")",
+      "prefixes": [
+        "00:30:7e"
+      ],
+      "adaptation": "optional vendor association; unique asset assignment required"
+    },
+    {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/NotableDevices.kt",
+      "line": 59,
+      "namespace": "OUI",
+      "raw": "add(NotableCategory.ACTIONCAM, \"GoPro\",\n            \"04:41:69\", \"04:57:47\", \"24:74:f7\", \"ac:04:aa\", \"d4:32:60\", \"d4:d9:19\", \"d8:96:85\", \"f4:dd:9e\")",
+      "prefixes": [
+        "04:41:69",
+        "04:57:47",
+        "24:74:f7",
+        "ac:04:aa",
+        "d4:32:60",
+        "d4:d9:19",
+        "d8:96:85",
+        "f4:dd:9e"
+      ],
+      "adaptation": "optional vendor association; unique asset assignment required"
+    },
+    {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/NotableDevices.kt",
+      "line": 61,
+      "namespace": "OUI",
+      "raw": "add(NotableCategory.ACTIONCAM, \"Insta360\", \"f0:55:82\")",
+      "prefixes": [
+        "f0:55:82"
+      ],
+      "adaptation": "optional vendor association; unique asset assignment required"
+    },
+    {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/NotableDevices.kt",
+      "line": 62,
+      "namespace": "OUI",
+      "raw": "add(NotableCategory.DRONE, \"DJI\",\n            \"04:a8:5a\", \"0c:9a:e6\", \"34:d2:62\", \"48:1c:b9\", \"4c:43:f6\", \"58:b8:58\", \"60:60:1f\", \"88:29:85\", \"8c:58:23\", \"e4:7a:2c\",\n            \"20:1f:55\", \"f8:40:68\", \"34:91:f0\", \"9c:5a:8a\", \"ec:72:f7\")",
+      "prefixes": [
+        "04:a8:5a",
+        "0c:9a:e6",
+        "34:d2:62",
+        "48:1c:b9",
+        "4c:43:f6",
+        "58:b8:58",
+        "60:60:1f",
+        "88:29:85",
+        "8c:58:23",
+        "e4:7a:2c",
+        "20:1f:55",
+        "f8:40:68",
+        "34:91:f0",
+        "9c:5a:8a",
+        "ec:72:f7"
+      ],
+      "adaptation": "optional vendor association; unique asset assignment required"
+    },
+    {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/NotableDevices.kt",
+      "line": 65,
+      "namespace": "OUI",
+      "raw": "add(NotableCategory.DRONE, \"Autel\", \"18:d7:93\")",
+      "prefixes": [
+        "18:d7:93"
+      ],
+      "adaptation": "optional vendor association; unique asset assignment required"
+    },
+    {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/NotableDevices.kt",
+      "line": 66,
+      "namespace": "OUI",
+      "raw": "add(NotableCategory.DRONE, \"Parrot\", \"00:12:1c\", \"00:26:7e\")",
+      "prefixes": [
+        "00:12:1c",
+        "00:26:7e"
+      ],
+      "adaptation": "optional vendor association; unique asset assignment required"
+    },
+    {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/NotableDevices.kt",
+      "line": 67,
+      "namespace": "OUI",
+      "raw": "add(NotableCategory.DRONE, \"Skydio\", \"38:1d:14\")",
+      "prefixes": [
+        "38:1d:14"
+      ],
+      "adaptation": "optional vendor association; unique asset assignment required"
+    },
+    {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/NotableDevices.kt",
+      "line": 68,
+      "namespace": "OUI",
+      "raw": "add(NotableCategory.BODYCAM, \"Digital Ally\", \"00:23:bd\")",
+      "prefixes": [
+        "00:23:bd"
+      ],
+      "adaptation": "optional vendor association; unique asset assignment required"
+    },
+    {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/NotableDevices.kt",
+      "line": 70,
+      "namespace": "OUI",
+      "raw": "add(NotableCategory.FLIPPER, \"Flipper Zero\", \"0c:fa:22\", \"80:e1:26\", \"80:e1:27\")",
+      "prefixes": [
+        "0c:fa:22",
+        "80:e1:26",
+        "80:e1:27"
+      ],
+      "adaptation": "optional vendor association; unique asset assignment required"
+    },
+    {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/NotableDevices.kt",
+      "line": 73,
+      "namespace": "mixed-company-and-service-ID",
+      "raw": "private val ID: Map<Int, NotableHit> = buildMap {\n        fun add(cat: NotableCategory, brand: String, vararg ids: Int) =\n            ids.forEach { put(it, NotableHit(brand, cat)) }\n\n        add(NotableCategory.SURVEILLANCE, \"Flock\", 0x09C8)\n        add(NotableCategory.GLASSES, \"Meta\", 0xFD5F, 0xFEB7, 0xFEB8, 0x01AB, 0x058E)\n        add(NotableCategory.GLASSES, \"Luxottica\", 0x0D53)\n        add(NotableCategory.TRACKER, \"Tile\", 0xFEED, 0xFEEC)\n        add(NotableCategory.TRACKER, \"Samsung SmartTag\", 0xFD5A)\n        add(NotableCategory.TRACKER, \"Chipolo\", 0xFE33)\n        add(NotableCategory.TRACKER, \"Globalstar\", 0x0576)\n\n        add(NotableCategory.DRONE, \"DJI\", 0x08AA)\n        add(NotableCategory.ACTIONCAM, \"GoPro\", 0x02F2, 0xFEA5, 0xFEA6)\n        add(NotableCategory.ACTIONCAM, \"Insta360\", 0x10D7, 0xFC30)\n\n        add(NotableCategory.FLIPPER, \"Flipper Zero\", 0x0E29, 0x3081, 0x3082, 0x3083)\n    }\n\n    ",
+      "adaptation": "not copied into company lookup; company names and categories come from full/makerCat"
+    },
+    {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/NotableDevices.kt",
+      "line": 116,
+      "namespace": "name-rules",
+      "raw": "fun match(name: String?, key: String?, companyId: Int?, serviceUuids: List<String>,\n              appleType: Int? = null, fmdn: Boolean = false, flockProbe: Boolean = false): NotableHit? {\n\n        if (flockProbe) return NotableHit(\"Flock\", NotableCategory.SURVEILLANCE)\n\n        if (name != null) {\n            val l = name.lowercase()\n            val flockName = (l.startsWith(\"flock\") && (l.length == 5 || !l[5].isLetter())) ||\n                (l.startsWith(\"penguin\") && (l.length == 7 || !l[7].isLetter())) ||\n                l.contains(\"pigvision\") || l.contains(\"fs ext battery\")\n            if (flockName) return NotableHit(\"Flock\", NotableCategory.SURVEILLANCE)\n\n            if (l.contains(\"pandwarf\") || l.contains(\"rogue pro\")) return NotableHit(\"PandwaRF\", NotableCategory.RFTOOL)\n\n            if (l.contains(\"usbkill\") || l.contains(\"usb killer\")) return NotableHit(\"USBKill\", NotableCategory.HACKTOOL)\n\n            if (l.contains(\"pwnagotchi\")) return NotableHit(\"Pwnagotchi\", NotableCategory.HACKTOOL)\n\n            if (l.startsWith(\"quest\") || l.contains(\"meta quest\")) return null\n        }\n        if (key != null && key.length >= 8) OUI[key.substring(0, 8).lowercase()]?.let { return it }\n        if (companyId != null) ID[companyId]?.let { return it }\n        for (u in serviceUuids) shortUuid(u)?.let { v -> ID[v]?.let { return it } }\n\n        if (appleType == 0x12) return NotableHit(\"Apple Find My\", NotableCategory.TRACKER)\n        if (fmdn) return NotableHit(\"Google Find My\", NotableCategory.TRACKER)\n        return null\n    }\n\n    fun flipperColor(serviceUuids: List<String>): String? {\n        for (u in serviceUuids) when (shortUuid(u)) {\n            0x3081 -> return \"Black\"\n            0x3082 -> return \"White\"\n            0x3083 -> return \"Transparent\"\n        }\n        return null\n    }\n",
+      "adaptation": "ASCII bounded tokens; overlapping/conflicting hints become unknown"
+    },
+    {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/BleClassifier.kt",
+      "line": 25,
+      "namespace": "name-rules",
+      "raw": "fun infer(\n        name: String?,\n        companyId: Int?,\n        serviceUuids: List<String>\n    ): Inference {\n        val svc = serviceUuids.map { it.uppercase() }\n\n        for (u in svc) {\n            val short = shorten(u)\n            strongService[short]?.let { (cat, icon) ->\n                return Inference(name, companyName(companyId), cat, icon)\n            }\n        }\n\n        val n = name?.trim()\n        if (companyId == 0x004C || (n != null && appleName(n))) {\n            val cat = when {\n                n == null -> \"Phone\"\n                n.contains(\"watch\", true) -> \"Watch\"\n                n.contains(\"airpod\", true) || n.contains(\"buds\", true) -> \"Audio\"\n                n.contains(\"macbook\", true) || n.contains(\"imac\", true) -> \"Computer\"\n                n.contains(\"ipad\", true) -> \"Tablet\"\n                n.contains(\"tv\", true) -> \"TV\"\n                else -> \"Phone\"\n            }\n            return Inference(name, \"Apple\", cat, iconFor(cat))\n        }\n\n        if (n != null) nameMatch(n)?.let { return it.copy(name = name) }\n\n        if (companyId != null) {\n            val hex = String.format(\"%04X\", companyId)\n            makerCat[hex]?.let { (cat, icon) ->\n                return Inference(name, companyName(companyId), cat, icon)\n            }\n        }\n\n        for (u in svc) {\n            val short = shorten(u)\n            serviceCat[short]?.let { (cat, icon) ->\n                return Inference(name, serviceMaker[short] ?: companyName(companyId), cat, icon)\n            }\n        }\n        for (u in svc) {\n            val short = shorten(u)\n            serviceMaker[short]?.let { mk ->\n                return Inference(name, mk, \"Accessory\", \"dot.radiowaves.left.and.right\")\n            }\n        }\n\n        val maker = companyName(companyId)\n        return if (maker != null)\n            Inference(name, maker, \"Accessory\", \"dot.radiowaves.left.and.right\")\n        else\n            Inference(name, null, \"Unidentified\", \"questionmark\")\n    }\n",
+      "adaptation": "ASCII bounded tokens; overlapping/conflicting hints become unknown"
+    },
+    {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/BleClassifier.kt",
+      "line": 91,
+      "namespace": "name-rules",
+      "raw": "private fun appleName(n: String): Boolean {\n        val l = n.lowercase()\n        return l.startsWith(\"iphone\") || l.startsWith(\"ipad\") || l.startsWith(\"macbook\") ||\n            l.contains(\"airpod\") || l.contains(\"apple watch\") || l.startsWith(\"imac\")\n    }\n",
+      "adaptation": "ASCII bounded tokens; overlapping/conflicting hints become unknown"
+    },
+    {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/BleClassifier.kt",
+      "line": 97,
+      "namespace": "name-rules",
+      "raw": "private fun nameMatch(n: String): Inference? {\n        val l = n.lowercase()\n        val table: List<Triple<List<String>, Pair<String?, String>, String>> = listOf(\n            Triple(listOf(\"govee\"), \"Govee\" to \"Smart home\", \"house.fill\"),\n            Triple(listOf(\"tile\"), \"Tile\" to \"Tracker\", \"mappin\"),\n            Triple(listOf(\"galaxy\", \"samsung\"), \"Samsung\" to \"Phone\", \"iphone\"),\n            Triple(listOf(\"pixel\"), \"Google\" to \"Phone\", \"iphone\"),\n            Triple(listOf(\"bose\"), \"Bose\" to \"Audio\", \"headphones\"),\n            Triple(listOf(\"jbl\"), \"JBL\" to \"Audio\", \"headphones\"),\n            Triple(listOf(\"mi \", \"xiaomi\", \"redmi\"), \"Xiaomi\" to \"Phone\", \"iphone\"),\n            Triple(listOf(\"fitbit\"), \"Fitbit\" to \"Watch\", \"applewatch\"),\n            Triple(listOf(\"garmin\"), \"Garmin\" to \"Watch\", \"applewatch\"),\n            Triple(listOf(\"tv\"), null to \"TV\", \"tv\"),\n            Triple(listOf(\"nest\"), \"Google Nest\" to \"Smart home\", \"house.fill\"),\n            Triple(listOf(\"printer\"), null to \"Printer\", \"printer.fill\")\n        )\n        for ((keys, catPair, icon) in table) {\n            if (keys.any { l.contains(it) }) {\n                val (maker, cat) = catPair\n                return Inference(n, maker, cat, icon)\n            }\n        }\n        return null\n    }\n",
+      "adaptation": "ASCII bounded tokens; overlapping/conflicting hints become unknown"
+    }
+  ],
+  "oui_subset": [
+    {
+      "prefix": "00044C",
+      "candidate": "Jenoptik",
+      "category": "TrafficCameraCandidate",
+      "source_line": 57,
+      "asset_records": [
+        [
+          "Jenoptik",
+          13785
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "00121C",
+      "candidate": "Parrot",
+      "category": "DroneCandidate",
+      "source_line": 66,
+      "asset_records": [
+        [
+          "Parrot Sa",
+          18595
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "00173D",
+      "candidate": "Neology",
+      "category": "TrafficCameraCandidate",
+      "source_line": 54,
+      "asset_records": [
+        [
+          "Neology",
+          36841
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "001829",
+      "candidate": "Gatso",
+      "category": "TrafficCameraCandidate",
+      "source_line": 56,
+      "asset_records": [
+        [
+          "Gatsometer",
+          36809
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "00229F",
+      "candidate": "Sensys Gatso",
+      "category": "TrafficCameraCandidate",
+      "source_line": 55,
+      "asset_records": [
+        [
+          "Sensys Traffic AB",
+          36438
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "0023BD",
+      "candidate": "Digital Ally",
+      "category": "BodycamCandidate",
+      "source_line": 68,
+      "asset_records": [
+        [
+          "Digital Ally, Inc.",
+          20428
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "0025DF",
+      "candidate": "Axon",
+      "category": "BodycamCandidate",
+      "source_line": 51,
+      "asset_records": [
+        [
+          "Axon Enterprise, Inc.",
+          31104
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "00267E",
+      "candidate": "Parrot",
+      "category": "DroneCandidate",
+      "source_line": 66,
+      "asset_records": [
+        [
+          "Parrot Sa",
+          33613
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "00307E",
+      "candidate": "Redflex",
+      "category": "TrafficCameraCandidate",
+      "source_line": 58,
+      "asset_records": [
+        [
+          "Redflex Communication Systems",
+          13936
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "00BF15",
+      "candidate": "Genetec",
+      "category": "TrafficCameraCandidate",
+      "source_line": 53,
+      "asset_records": [
+        [
+          "Genetec Inc.",
+          35792
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "044169",
+      "candidate": "GoPro",
+      "category": "CameraCandidate",
+      "source_line": 59,
+      "asset_records": [
+        [
+          "GoPro",
+          27117
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "045747",
+      "candidate": "GoPro",
+      "category": "CameraCandidate",
+      "source_line": 59,
+      "asset_records": [
+        [
+          "GoPro",
+          536
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "04A85A",
+      "candidate": "DJI",
+      "category": "DroneCandidate",
+      "source_line": 62,
+      "asset_records": [
+        [
+          "Sz Dji Technology Co.,Ltd",
+          39024
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "0C9AE6",
+      "candidate": "DJI",
+      "category": "DroneCandidate",
+      "source_line": 62,
+      "asset_records": [
+        [
+          "Sz Dji Technology Co.,Ltd",
+          7478
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "0CBF15",
+      "candidate": "Genetec",
+      "category": "TrafficCameraCandidate",
+      "source_line": 53,
+      "asset_records": [
+        [
+          "Genetec Inc.",
+          10813
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "0CFA22",
+      "candidate": "Flipper Zero",
+      "category": "SecurityToolCandidate",
+      "source_line": 70,
+      "asset_records": [
+        [
+          "Flipper Devices Inc",
+          38851
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "18D793",
+      "candidate": "Autel",
+      "category": "DroneCandidate",
+      "source_line": 65,
+      "asset_records": [
+        [
+          "IEEE Registration Authority",
+          694
+        ],
+        [
+          "zhejiang Anhong technology co.,ltd",
+          40064
+        ],
+        [
+          "Kraken Technologies Ltd",
+          40065
+        ],
+        [
+          "Clarity Medical Pvt Ltd",
+          40066
+        ],
+        [
+          "Annapurna labs",
+          40067
+        ],
+        [
+          "Shenzhen JieXingTong Technology Co.,LTD",
+          41380
+        ],
+        [
+          "Verification & Validation Technology Co.,Ltd",
+          41381
+        ],
+        [
+          "Torsa Global",
+          41385
+        ],
+        [
+          "Teegarden Applied Science Inc",
+          42668
+        ],
+        [
+          "EcoG",
+          42669
+        ],
+        [
+          "Private",
+          43877
+        ],
+        [
+          "Remote Engineer B.V.",
+          43976
+        ],
+        [
+          "Autel lntelligent Technology Corp.,Ltd",
+          43977
+        ],
+        [
+          "JFA Electronics Industry and Commerce EIRELI",
+          45291
+        ],
+        [
+          "DongGuan Orient Electronics & Metal Co.,Ltd",
+          45294
+        ],
+        [
+          "Hydrotechnik GmbH",
+          45295
+        ],
+        [
+          "Shenzhen JieXingTong Technology Co.,LTD",
+          63267
+        ],
+        [
+          "Annapurna labs",
+          63268
+        ],
+        [
+          "Hydrotechnik GmbH",
+          63269
+        ],
+        [
+          "Verification & Validation Technology Co.,Ltd",
+          63270
+        ],
+        [
+          "Remote Engineer B.V.",
+          63271
+        ],
+        [
+          "DongGuan Orient Electronics & Metal Co.,Ltd",
+          63272
+        ],
+        [
+          "Autel lntelligent Technology Corp.,Ltd",
+          63273
+        ],
+        [
+          "JFA Electronics Industry and Commerce EIRELI",
+          63274
+        ],
+        [
+          "Torsa Global",
+          63275
+        ],
+        [
+          "Clarity Medical Pvt Ltd",
+          63276
+        ],
+        [
+          "zhejiang Anhong technology co.,ltd",
+          63277
+        ],
+        [
+          "EcoG",
+          63278
+        ],
+        [
+          "Private",
+          63279
+        ],
+        [
+          "Kraken Technologies Ltd",
+          63280
+        ],
+        [
+          "Teegarden Applied Science Inc",
+          63281
+        ],
+        [
+          "Shenzhen JieXingTong Technology",
+          77135
+        ],
+        [
+          "Annapurna labs",
+          77136
+        ],
+        [
+          "Hydrotechnik GmbH",
+          77137
+        ],
+        [
+          "Verification & Validation Technology",
+          77138
+        ],
+        [
+          "Remote Engineer",
+          77139
+        ],
+        [
+          "DongGuan Orient Electronics & Metal",
+          77140
+        ],
+        [
+          "Autel lntelligent Technology",
+          77141
+        ],
+        [
+          "JFA Electronics Industry and Commerce Eireli",
+          77142
+        ],
+        [
+          "Torsa Global",
+          77143
+        ],
+        [
+          "Clarity Medical Pvt",
+          77144
+        ],
+        [
+          "zhejiang Anhong technology",
+          77145
+        ],
+        [
+          "EcoG",
+          77146
+        ],
+        [
+          "Private",
+          77147
+        ],
+        [
+          "Kraken Technologies",
+          77148
+        ],
+        [
+          "Teegarden Applied Science",
+          77149
+        ]
+      ],
+      "ambiguous_or_missing": true
+    },
+    {
+      "prefix": "201F55",
+      "candidate": "DJI",
+      "category": "DroneCandidate",
+      "source_line": 62,
+      "asset_records": [
+        [
+          "DJI Osmo Technology Co., Ltd.",
+          39659
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "2474F7",
+      "candidate": "GoPro",
+      "category": "CameraCandidate",
+      "source_line": 59,
+      "asset_records": [
+        [
+          "GoPro",
+          9585
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "3491F0",
+      "candidate": "DJI",
+      "category": "DroneCandidate",
+      "source_line": 62,
+      "asset_records": [
+        [
+          "Dji Baiwang Technology Co Ltd",
+          39867
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "34D262",
+      "candidate": "DJI",
+      "category": "DroneCandidate",
+      "source_line": 62,
+      "asset_records": [
+        [
+          "Sz Dji Technology Co.,Ltd",
+          30465
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "381D14",
+      "candidate": "Skydio",
+      "category": "DroneCandidate",
+      "source_line": 67,
+      "asset_records": [
+        [
+          "Skydio Inc.",
+          25686
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "481CB9",
+      "candidate": "DJI",
+      "category": "DroneCandidate",
+      "source_line": 62,
+      "asset_records": [
+        [
+          "Sz Dji Technology Co.,Ltd",
+          6595
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "4C43F6",
+      "candidate": "DJI",
+      "category": "DroneCandidate",
+      "source_line": 62,
+      "asset_records": [
+        [
+          "Sz Dji Technology Co.,Ltd",
+          39456
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "58B858",
+      "candidate": "DJI",
+      "category": "DroneCandidate",
+      "source_line": 62,
+      "asset_records": [
+        [
+          "Sz Dji Technology Co.,Ltd",
+          22823
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "60601F",
+      "candidate": "DJI",
+      "category": "DroneCandidate",
+      "source_line": 62,
+      "asset_records": [
+        [
+          "Sz Dji Technology Co.,Ltd",
+          14606
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "80E126",
+      "candidate": "Flipper Zero",
+      "category": "SecurityToolCandidate",
+      "source_line": 70,
+      "asset_records": [],
+      "ambiguous_or_missing": true
+    },
+    {
+      "prefix": "80E127",
+      "candidate": "Flipper Zero",
+      "category": "SecurityToolCandidate",
+      "source_line": 70,
+      "asset_records": [],
+      "ambiguous_or_missing": true
+    },
+    {
+      "prefix": "882985",
+      "candidate": "DJI",
+      "category": "DroneCandidate",
+      "source_line": 62,
+      "asset_records": [
+        [
+          "Sz Dji Technology Co.,Ltd",
+          15510
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "8C5823",
+      "candidate": "DJI",
+      "category": "DroneCandidate",
+      "source_line": 62,
+      "asset_records": [
+        [
+          "Sz Dji Technology Co.,Ltd",
+          7363
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "9C5A8A",
+      "candidate": "DJI",
+      "category": "DroneCandidate",
+      "source_line": 62,
+      "asset_records": [
+        [
+          "Dji Baiwang Technology Co Ltd",
+          15124
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "AC04AA",
+      "candidate": "GoPro",
+      "category": "CameraCandidate",
+      "source_line": 59,
+      "asset_records": [
+        [
+          "GoPro",
+          38823
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "B41E52",
+      "candidate": "Flock",
+      "category": "SurveillanceCandidate",
+      "source_line": 49,
+      "asset_records": [
+        [
+          "Flock Safety",
+          30706
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "D43260",
+      "candidate": "GoPro",
+      "category": "CameraCandidate",
+      "source_line": 59,
+      "asset_records": [
+        [
+          "GoPro",
+          9872
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "D4D919",
+      "candidate": "GoPro",
+      "category": "CameraCandidate",
+      "source_line": 59,
+      "asset_records": [
+        [
+          "GoPro",
+          9874
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "D89685",
+      "candidate": "GoPro",
+      "category": "CameraCandidate",
+      "source_line": 59,
+      "asset_records": [
+        [
+          "GoPro",
+          25729
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "E47A2C",
+      "candidate": "DJI",
+      "category": "DroneCandidate",
+      "source_line": 62,
+      "asset_records": [
+        [
+          "Sz Dji Technology Co.,Ltd",
+          14607
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "EC72F7",
+      "candidate": "DJI",
+      "category": "DroneCandidate",
+      "source_line": 62,
+      "asset_records": [
+        [
+          "Dji Baiwang Technology Co Ltd",
+          31641
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "F05582",
+      "candidate": "Insta360",
+      "category": "CameraCandidate",
+      "source_line": 61,
+      "asset_records": [
+        [
+          "Arashi Vision Inc.",
+          23418
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "F4DD9E",
+      "candidate": "GoPro",
+      "category": "CameraCandidate",
+      "source_line": 59,
+      "asset_records": [
+        [
+          "GoPro",
+          9873
+        ]
+      ],
+      "ambiguous_or_missing": false
+    },
+    {
+      "prefix": "F84068",
+      "candidate": "DJI",
+      "category": "DroneCandidate",
+      "source_line": 62,
+      "asset_records": [
+        [
+          "SZ DJI Ronin Technology Co., Ltd.",
+          23616
+        ]
+      ],
+      "ambiguous_or_missing": false
+    }
+  ],
+  "company_subset": [
+    {
+      "id": 76,
+      "maker": "Apple, Inc.",
+      "full_json_pointer": "/full/76",
+      "maker_category_json_pointer": "/makerCat/004C",
+      "asset_category": null,
+      "native_category": "Unknown"
+    },
+    {
+      "id": 117,
+      "maker": "Samsung Electronics Co. Ltd.",
+      "full_json_pointer": "/full/117",
+      "maker_category_json_pointer": "/makerCat/0075",
+      "asset_category": null,
+      "native_category": "Unknown"
+    },
+    {
+      "id": 135,
+      "maker": "Garmin International, Inc.",
+      "full_json_pointer": "/full/135",
+      "maker_category_json_pointer": "/makerCat/0087",
+      "asset_category": "Fitness",
+      "native_category": "Fitness"
+    },
+    {
+      "id": 158,
+      "maker": "Bose Corporation",
+      "full_json_pointer": "/full/158",
+      "maker_category_json_pointer": "/makerCat/009E",
+      "asset_category": null,
+      "native_category": "Unknown"
+    },
+    {
+      "id": 224,
+      "maker": "Google",
+      "full_json_pointer": "/full/224",
+      "maker_category_json_pointer": "/makerCat/00E0",
+      "asset_category": null,
+      "native_category": "Unknown"
+    },
+    {
+      "id": 398,
+      "maker": "Google LLC",
+      "full_json_pointer": "/full/398",
+      "maker_category_json_pointer": "/makerCat/018E",
+      "asset_category": null,
+      "native_category": "Unknown"
+    },
+    {
+      "id": 427,
+      "maker": "Meta Platforms, Inc.",
+      "full_json_pointer": "/full/427",
+      "maker_category_json_pointer": "/makerCat/01AB",
+      "asset_category": null,
+      "native_category": "Unknown"
+    },
+    {
+      "id": 734,
+      "maker": "Samsung SDS Co., Ltd.",
+      "full_json_pointer": "/full/734",
+      "maker_category_json_pointer": "/makerCat/02DE",
+      "asset_category": null,
+      "native_category": "Unknown"
+    },
+    {
+      "id": 741,
+      "maker": "Espressif Systems (Shanghai) Co., Ltd.",
+      "full_json_pointer": "/full/741",
+      "maker_category_json_pointer": "/makerCat/02E5",
+      "asset_category": null,
+      "native_category": "Unknown"
+    },
+    {
+      "id": 754,
+      "maker": "GoPro, Inc.",
+      "full_json_pointer": "/full/754",
+      "maker_category_json_pointer": "/makerCat/02F2",
+      "asset_category": "Camera",
+      "native_category": "CameraCandidate"
+    },
+    {
+      "id": 911,
+      "maker": "Xiaomi Inc.",
+      "full_json_pointer": "/full/911",
+      "maker_category_json_pointer": "/makerCat/038F",
+      "asset_category": null,
+      "native_category": "Unknown"
+    },
+    {
+      "id": 1398,
+      "maker": "Globalstar, Inc.",
+      "full_json_pointer": "/full/1398",
+      "maker_category_json_pointer": "/makerCat/0576",
+      "asset_category": "Tracker",
+      "native_category": "Tracker"
+    },
+    {
+      "id": 1422,
+      "maker": "Meta Platforms Technologies, LLC",
+      "full_json_pointer": "/full/1422",
+      "maker_category_json_pointer": "/makerCat/058E",
+      "asset_category": null,
+      "native_category": "Unknown"
+    },
+    {
+      "id": 1660,
+      "maker": "Tile, Inc.",
+      "full_json_pointer": "/full/1660",
+      "maker_category_json_pointer": "/makerCat/067C",
+      "asset_category": "Tracker",
+      "native_category": "Tracker"
+    },
+    {
+      "id": 2218,
+      "maker": "SZ DJI TECHNOLOGY CO.,LTD",
+      "full_json_pointer": "/full/2218",
+      "maker_category_json_pointer": "/makerCat/08AA",
+      "asset_category": "Drone",
+      "native_category": "DroneCandidate"
+    },
+    {
+      "id": 2243,
+      "maker": "CHIPOLO d.o.o.",
+      "full_json_pointer": "/full/2243",
+      "maker_category_json_pointer": "/makerCat/08C3",
+      "asset_category": "Tracker",
+      "native_category": "Tracker"
+    },
+    {
+      "id": 2504,
+      "maker": "XUNTONG",
+      "full_json_pointer": "/full/2504",
+      "maker_category_json_pointer": "/makerCat/09C8",
+      "asset_category": null,
+      "native_category": "Unknown"
+    },
+    {
+      "id": 3411,
+      "maker": "Luxottica Group S.p.A",
+      "full_json_pointer": "/full/3411",
+      "maker_category_json_pointer": "/makerCat/0D53",
+      "asset_category": null,
+      "native_category": "Unknown"
+    },
+    {
+      "id": 3625,
+      "maker": "Flipper Devices Inc.",
+      "full_json_pointer": "/full/3625",
+      "maker_category_json_pointer": "/makerCat/0E29",
+      "asset_category": null,
+      "native_category": "Unknown"
+    },
+    {
+      "id": 4311,
+      "maker": "Arashi Vision Inc.",
+      "full_json_pointer": "/full/4311",
+      "maker_category_json_pointer": "/makerCat/10D7",
+      "asset_category": "Camera",
+      "native_category": "CameraCandidate"
+    }
+  ],
+  "native_rule_map": {
+    "ble.name.govee": {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/BleClassifier.kt",
+      "line": 100,
+      "source_marker": "Triple(listOf(\"govee\""
+    },
+    "ble.name.tile": {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/BleClassifier.kt",
+      "line": 101,
+      "source_marker": "Triple(listOf(\"tile\""
+    },
+    "ble.name.samsung": {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/BleClassifier.kt",
+      "line": 102,
+      "source_marker": "Triple(listOf(\"galaxy\""
+    },
+    "ble.name.pixel": {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/BleClassifier.kt",
+      "line": 103,
+      "source_marker": "Triple(listOf(\"pixel\""
+    },
+    "ble.name.bose": {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/BleClassifier.kt",
+      "line": 104,
+      "source_marker": "Triple(listOf(\"bose\""
+    },
+    "ble.name.jbl": {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/BleClassifier.kt",
+      "line": 105,
+      "source_marker": "Triple(listOf(\"jbl\""
+    },
+    "ble.name.xiaomi": {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/BleClassifier.kt",
+      "line": 106,
+      "source_marker": "Triple(listOf(\"mi \""
+    },
+    "ble.name.fitbit": {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/BleClassifier.kt",
+      "line": 107,
+      "source_marker": "Triple(listOf(\"fitbit\""
+    },
+    "ble.name.garmin": {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/BleClassifier.kt",
+      "line": 108,
+      "source_marker": "Triple(listOf(\"garmin\""
+    },
+    "ble.name.tv": {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/BleClassifier.kt",
+      "line": 109,
+      "source_marker": "Triple(listOf(\"tv\""
+    },
+    "ble.name.nest": {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/BleClassifier.kt",
+      "line": 110,
+      "source_marker": "Triple(listOf(\"nest\""
+    },
+    "ble.name.printer": {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/BleClassifier.kt",
+      "line": 111,
+      "source_marker": "Triple(listOf(\"printer\""
+    },
+    "ble.apple.name": {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/BleClassifier.kt",
+      "line": 40,
+      "source_marker": "if (companyId == 0x004C"
+    },
+    "ble.asset.maker-category": {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/BleClassifier.kt",
+      "line": 57,
+      "source_marker": "makerCat[hex]"
+    },
+    "notable.name.flock": {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/NotableDevices.kt",
+      "line": 123,
+      "source_marker": "val flockName"
+    },
+    "notable.name.pandwarf": {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/NotableDevices.kt",
+      "line": 128,
+      "source_marker": "if (l.contains(\"pandwarf\")"
+    },
+    "notable.name.usbkill": {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/NotableDevices.kt",
+      "line": 130,
+      "source_marker": "if (l.contains(\"usbkill\")"
+    },
+    "notable.name.pwnagotchi": {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/NotableDevices.kt",
+      "line": 132,
+      "source_marker": "if (l.contains(\"pwnagotchi\")"
+    },
+    "notable.oui.vendor-association": {
+      "source": "app/src/main/java/com/rocketgod/warble/classify/NotableDevices.kt",
+      "line": 45,
+      "source_marker": "private val OUI:"
+    }
+  },
+  "deliberate_differences": [
+    "Vendor association is not device proof or a threat/activity verdict.",
+    "Surveillance/bodycam/traffic/glasses candidate categories require explicit opt-in.",
+    "Locally administered, multicast, and unknown/random BLE addresses cannot supply OUI evidence.",
+    "A valid full MAC is required; malformed or arbitrary prefix-only input is rejected.",
+    "BLE company and service UUID namespaces remain separate.",
+    "Company-only Apple/Meta observations are vendor-only, not Phone/Glasses.",
+    "Ambiguous duplicate six-hex OUI asset records are not last-wins.",
+    "Substring false positives use token boundaries; contradictory rules yield unknown.",
+    "Full OUI database loading and Android icons/banners/threat lanes are deferred.",
+    "Service UUID, Apple manufacturer payload subtype, Find My and probe behavior rules are deferred."
+  ]
+}
